@@ -31,7 +31,7 @@ Drop the folder into your `~/.claude/skills/` directory:
 
 ```bash
 cd ~/.claude/skills
-git clone https://github.com/joe-cameron/script-or-click.git
+git clone https://github.com/joec8125-alt/script-or-click.git
 ```
 
 Or symlink from a development location.
